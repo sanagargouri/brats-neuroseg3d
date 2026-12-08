@@ -1,0 +1,11 @@
+.venv/
+data/
+models/
+*.nii
+*.nii.gz
+*.pt
+*.pth
+*.onnx
+__pycache__/
+.ipynb_checkpoints/
+mlruns/
