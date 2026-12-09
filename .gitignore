@@ -9,3 +9,13 @@ models/
 __pycache__/
 .ipynb_checkpoints/
 mlruns/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+.env
